@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>მსოფლიო თასი • 1930–2026</title>
+    <link rel="stylesheet" href="vendor/leaflet.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <b>◉ &nbsp; მსოფლიო თასი</b>
+      <nav>
+        <a href="#history">ისტორია</a><a href="#geo">რუკა</a
+        ><a href="#stats">სტატისტიკა</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <small>1930 — 2026 &nbsp; / &nbsp; 23 ტურნირი</small>
+          <h1>ფეხბურთის მსოფლიო<br />ჩემპიონატების ისტორია</h1>
+          <p>
+            მონტევიდეოდან ისტ-რეზერფორდამდე — როგორ გაიზარდა 13 გუნდის ტურნირი
+            და როგორ იცვლებოდა ფეხბურთის გეოგრაფია?
+          </p>
+          <a class="cta" href="#history">დაიწყე მოგზაურობა &nbsp; ↓</a>
+        </div>
+        <a id="credit" target="_blank">ფოტო ↗</a>
+      </section>
+      <section id="history">
+        <h2>ქრონოლოგია</h2>
+        <div class="scroll"><div id="axis"></div></div>
+        <div class="split">
+          <figure>
+            <img id="photo" alt="" />
+            <figcaption><a id="source" target="_blank"></a></figcaption>
+          </figure>
+          <article aria-live="polite">
+            <small id="where"></small><strong id="year"></strong>
+            <h3 id="score"></h3>
+            <p id="story"></p>
+            <div class="controls">
+              <button id="prev" aria-label="წინა">←</button
+              ><span id="count"></span
+              ><button id="next" aria-label="შემდეგი">→</button>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="geo">
+        <div class="row">
+          <h2>გადამწყვეტი მატჩების რუკა</h2>
+          <button id="reset">ყველა სტადიონი</button>
+        </div>
+        <p id="venue"></p>
+        <button id="retry" hidden>
+          გამარტივებული რუკა • OpenStreetMap-ის ხელახლა ჩატვირთვა
+        </button>
+        <div id="map"></div>
+      </section>
+      <section id="stats">
+        <div class="row">
+          <h2>ტურნირები რიცხვებში</h2>
+          <select id="metric" aria-label="მაჩვენებელი">
+            <option value="goals">გოლები</option>
+            <option value="teams">გუნდები</option>
+            <option value="attendance">დასწრება</option>
+          </select>
+        </div>
+        <p id="value"></p>
+        <div class="scroll"><div id="chart"></div></div>
+        <p>
+          აირჩიე სვეტი შესაბამისი ჩემპიონატის სანახავად. დასწრება ყველა მატჩზე
+          დასწრების ჯამია.
+        </p>
+        <a href="#history">არჩეული ტურნირი ↑</a>
+      </section>
+    </main>
+    <script src="vendor/leaflet.js"></script>
+    <script src="vendor/d3.min.js"></script>
+    <script src="vendor/world.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/events.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/timeline.js"></script>
+    <script src="js/map.js"></script>
+    <script src="js/chart.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
